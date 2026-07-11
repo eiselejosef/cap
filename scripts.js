@@ -25,8 +25,11 @@ const translations = {
         galleryTitle: "Gallery",
         infoTitle: "About the Apartment",
         infoText: `
-            Spend an unforgettable holiday on the French Riviera in this lovely 2-room apartment of 28m2 with 4 beds, on the 2nd and top floor with an 8m2 terrace. Enjoy the southeast exposure and the magnificent sea view!<br><br>
-            <strong>Layout:</strong><br>
+            Spend an unforgettable holiday on the French Riviera in this charming 2-room apartment (28 m²), accommodating up to 4 guests and featuring an 8 m² terrace. Enjoy its southeast exposure and the magnificent sea view!<br><br>
+            <strong>Location :</strong><br>
+            - The apartment is located near Saint-Raphaël/Agay, within the CAP ESTEREL holiday village, and is only 300 m (approx. 5 minutes’ walk) from Plage du Pourrousset beach.<br>
+            - In the quiet “Le Belvédère” area, on the 2nd and top floor of building D4, you will enjoy a unique panoramic sea view — the perfect place to experience the beauty of the French Riviera.<br><br>
+            <strong>Equipment :</strong><br>
             - a bedroom with a double bed (140 x 190 cm) + television, access to the terrace<br>
             - a living room with a sofa bed for 2 people (80 x 190 cm) + television, access to the terrace<br>
             - equipped kitchen: microwave, dishwasher, coffee machine<br>
@@ -34,7 +37,7 @@ const translations = {
             - separate toilet<br>
             - accommodation for max. 4 people<br><br>
             <strong>Weekly rental in high season.</strong><br>
-            <strong>INCLUDED IN THE RENTAL PRICE:</strong><br>
+            <strong>INCLUDED IN THE RENTAL PRICE :</strong><br>
             * CLEANING<br>
             * ACCESS TO THE POOLS<br>
             * COVERED PARKING<br>
@@ -84,7 +87,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "How to Book",
-        bookingText: "To book our apartment or obtain additional information, please contact us via the platform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>",
+        bookingText: "The apartment can be booked through the <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> platform.<br><br>If you have any questions or would like further information, please feel free to contact us by email at <a href=\"mailto:capesterel83@yahoo.com\" title=\"Send email to Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Location",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -113,7 +116,7 @@ const translations = {
         prevButton: "Previous",
         openGalleryButton: "Open Gallery",
         ogTitle: "STUNNING Sea View – Agay – Apartment T2 / CAP ESTEREL",
-        ogDescription: "Beautiful 2-room apartment, 28m2, 4 beds, 2nd and top floor, terrace 8m2. Stunning panoramic sea view."
+        ogDescription: "Beautiful 2-room apartment, 28 m², 4 beds, 2nd and top floor, terrace 8 m². Stunning panoramic sea view."
     },
     fr: {
         navbarBrand: "Appartement de vacances",
@@ -121,7 +124,10 @@ const translations = {
         galleryTitle: "Galerie",
         infoTitle: "À propos de l'appartement",
         infoText: `
-            Venez passer des vacances inoubliables sur la Côte d'Azur dans ce joli 2 pièces de 28m2 avec 4 couchages, au 2ème et dernier étage et terrasse de 8m2. Profitez de l'exposition sud-est et de la magnifique vue mer!<br><br>
+            Venez passer des vacances inoubliables sur la Côte d'Azur dans ce charmant appartement de 2 pièces de 28 m², pouvant accueillir jusqu'à 4 personnes, avec une terrasse de 8 m². Profitez de son exposition sud-est et de sa magnifique vue sur la mer !<br><br>
+            <strong>Situation :</strong><br>
+            - L’appartement est situé à proximité de Saint-Raphaël/Agay, dans le village-vacances CAP ESTEREL, et se trouve à seulement 300 m (environ 5 minutes à pied) de la plage du Pourrousset.<br>
+            - Dans le quartier calme du Belvédère, au 2ᵉ et dernier étage du bâtiment D4, vous profiterez d’une vue panoramique exceptionnelle sur la mer — l’endroit idéal pour apprécier toute la beauté de la Côte d’Azur.<br><br>
             <strong>Aménagement :</strong><br>
             - une chambre avec lit double (140 x 190 cm) + télévision, accès terrasse<br>
             - un séjour avec canapé-lit 2 couchages (80 x 190 cm) + télévision, accès terrasse<br>
@@ -180,7 +186,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Comment réserver",
-        bookingText: "Pour réserver notre appartement ou obtenir des informations supplémentaires, veuillez nous contacter via la plateforme <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>",
+        bookingText: "La réservation s'effectue via la plateforme <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>.<br><br>Pour toute question ou si vous souhaitez obtenir de plus amples informations, n'hésitez pas à nous contacter par e-mail à <a href=\"mailto:capesterel83@yahoo.com\" title=\"Envoyer un email à Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Localisation",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -209,7 +215,7 @@ const translations = {
         prevButton: "Précédent",
         openGalleryButton: "Ouvrir la Galerie",
         ogTitle: "SPLENDIDE Vue Mer panoramique – Agay – Appart T2 / CAP ESTEREL",
-        ogDescription: "Joli 2 pièces 28m2, 4 couchages, 2ème et dernier étage, terrasse 8m2. Magnifique vue mer panoramique."
+        ogDescription: "Joli 2 pièces 28 m², 4 couchages, 2ème et dernier étage, terrasse 8 m². Magnifique vue mer panoramique."
 
     },
     it: {
@@ -218,7 +224,10 @@ const translations = {
         galleryTitle: "Galleria",
         infoTitle: "Informazioni sull'appartamento",
         infoText: `
-            Venite a trascorrere una vacanza indimenticabile sulla Costa Azzurra in questo grazioso bilocale di 28m2 con 4 posti letto, al 2° e ultimo piano e terrazza di 8m2. Godetevi l'esposizione a sud-est e la magnifica vista mare!<br><br>
+            Venite a trascorrere una vacanza indimenticabile sulla Costa Azzurra in questo grazioso appartamento di 2 locali di 28 m², con 4 posti letto e una terrazza di 8 m². Godetevi l'esposizione a sud-est e la splendida vista sul mare!<br><br>
+            <strong>Posizione :</strong><br>
+            - L’appartamento si trova nei pressi di Saint-Raphaël/Agay, nel villaggio turistico CAP ESTEREL, a soli 300 m (circa 5 minuti a piedi) dalla spiaggia di Plage du Pourrousset.<br>
+            - Nel tranquillo quartiere “Le Belvédère”, al 2° e ultimo piano dell’edificio D4, vi attende una splendida vista panoramica sul mare — il luogo perfetto per godere della bellezza della Costa Azzurra.<br><br>
             <strong>Aménagement :</strong><br>
             - una camera con letto matrimoniale (140 x 190 cm) + televisione, accesso alla terrazza<br>
             - un soggiorno con divano letto per 2 persone (80 x 190 cm) + televisione, accesso alla terrazza<br>
@@ -227,14 +236,14 @@ const translations = {
             - WC separato<br>
             - Alloggio per max. 4 persone<br><br>
             <strong>Affitto settimanale in alta stagione.</strong><br>
-            <strong>INCLUSO NEL PREZZO DELL'AFFITTO:</strong><br>
+            <strong>INCLUSO NEL PREZZO DELL'AFFITTO :</strong><br>
             * PULIZIA<br>
             * ACCESSO ALLE PISCINE<br>
             * PARCHEGGIO COPERTO<br>
             * INTERNET/WIFI: Accesso gratuito a Internet ad alta velocità tramite fibra ottica<br>
             * TV: Oltre 200 canali<br>
             * Accoglienza personalizzata e check-in e check-out<br><br>
-            <strong>A PAGAMENTO:</strong><br>
+            <strong>A PAGAMENTO :</strong><br>
             BIANCHERIA DA LETTO E ASCIUGAMANI su richiesta.<br><br>
             <strong>Cauzione:</strong> 600 € per soggiorno<br><br>
             <em>Si prega di notare:</em> Accesso all'appartamento senza ascensore. Animali non ammessi, appartamento non fumatori.
@@ -277,7 +286,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Come prenotare",
-        bookingText: "Per prenotare il nostro appartamento o ottenere ulteriori informazioni, contattaci tramite la piattaforma <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>",
+        bookingText: "La prenotazione viene effettuata tramite la piattaforma <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>.<br><br>Per qualsiasi domanda o per ricevere ulteriori informazioni, non esitate a contattarci via e-mail all'indirizzo <a href=\"mailto:capesterel83@yahoo.com\" title=\"Invia un'email a Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Localizzazione",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -306,7 +315,7 @@ const translations = {
         prevButton: "Precedente",
         openGalleryButton: "Apri Galleria",
         ogTitle: "SPLENDIDA Vista Mare – Agay – Appartamento T2 / CAP ESTEREL",
-        ogDescription: "Bellissimo bilocale, 28m2, 4 posti letto, 2° e ultimo piano, terrazza 8m2. Splendida vista mare panoramica."
+        ogDescription: "Bellissimo bilocale, 28 m², 4 posti letto, 2° e ultimo piano, terrazza 8 m². Splendida vista mare panoramica."
 
     },
     de: {
@@ -315,8 +324,11 @@ const translations = {
         galleryTitle: "Galerie",
         infoTitle: "Über die Wohnung",
         infoText: `
-            Verbringen Sie einen unvergesslichen Urlaub an der Côte d'Azur in dieser hübschen 2-Zimmer-Wohnung mit 28m2 und 4 Schlafplätzen, im 2. und letzten Stockwerk und einer 8m2 großen Terrasse. Genießen Sie die südöstliche Ausrichtung und den herrlichen Meerblick!<br><br>
-            <strong>Ausstattung:</strong><br>
+            Verbringen Sie einen unvergesslichen Urlaub an der Côte d'Azur in dieser hübschen 2-Zimmer-Wohnung (28 m²) und 4 Schlafplätzen und einer 8 m² großen Terrasse. Freuen Sie sich auf die südöstliche Ausrichtung und einen herrlichen Meerblick!<br><br>
+            <strong>Lage :</strong><br>
+            - Die Wohnung befindet sich in der Nähe von Saint-Raphaël/Agay im Feriendorf CAP ESTEREL und liegt nur 300 m (ca. 5 Gehminuten) vom Strand Plage du Pourrousset entfernt.<br>
+            - Im ruhigen Quartier "Le Belvédère", im 2. und obersten Stock des Gebäudes D4, erwartet Sie ein einzigartiger Panoramablick über das Meer - der perfekte Ort, um die Schönheit der Côte d'Azur zu geniessen.<br><br>
+            <strong>Ausstattung :</strong><br>
             - ein Schlafzimmer mit Doppelbett (140 x 190 cm) + Fernseher, Zugang zur Terrasse<br>
             - ein Wohnzimmer mit Schlafsofa für 2 Personen (80 x 190 cm) + Fernseher, Zugang zur Terrasse<br>
             - ausgestattete Küche: Mikrowelle, Geschirrspüler, Kaffeemaschine<br>
@@ -324,14 +336,14 @@ const translations = {
             - separates WC<br>
             - Unterkunft für max. 4 Personen<br><br>
             <strong>Wochenweise Vermietung in der Hochsaison.</strong><br>
-            <strong>IM MIETPREIS ENTHALTEN:</strong><br>
+            <strong>IM MIETPREIS ENTHALTEN :</strong><br>
             * REINIGUNG<br>
             * ZUGANG ZU DEN SCHWIMMBÄDERN<br>
             * ÜBERDACHTER PARKPLATZ<br>
             * INTERNET/WLAN: Kostenloser Zugang zu Hochgeschwindigkeitsinternet über Glasfaser<br>
             * TV: Mehr als 200 Sender<br>
             * Persönlicher Empfang beim Ein- und Auschecken<br><br>
-            <strong>GEGEN AUFPREIS:</strong><br>
+            <strong>GEGEN AUFPREIS :</strong><br>
             BETTWÄSCHE UND HANDTÜCHER auf Anfrage.<br><br>
             <strong>Kaution:</strong> 600 € pro Aufenthalt<br><br>
             <em>Bitte beachten:</em> Zugang zur Wohnung ohne Aufzug. Haustiere nicht erlaubt, Nichtraucherwohnung.
@@ -374,7 +386,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Wie man bucht",
-        bookingText: "Um unsere Wohnung zu buchen oder weitere Informationen zu erhalten, kontaktieren Sie uns bitte über die Plattform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>",
+        bookingText: "Die Buchung wird über die Plattform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> vorgenommen.<br><br>Wenn Sie Fragen haben oder weitere Informationen wünschen, kontaktieren Sie uns gerne per E-Mail unter <a href=\"mailto:capesterel83@yahoo.com\" title=\"Email an Cap Esterel senden\">capesterel83@yahoo.com</a>",
         routeTitle: "Anreise",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -403,7 +415,7 @@ const translations = {
         prevButton: "Zurück",
         openGalleryButton: "Galerie öffnen",
         ogTitle: "WUNDERSCHÖNER Meerblick – Agay – Wohnung T2 / CAP ESTEREL",
-        ogDescription: "Schöne 2-Zimmer-Wohnung, 28m2, 4 Schlafplätze, 2. und oberste Etage, Terrasse 8m2. Wunderschöner Meerblick."
+        ogDescription: "Schöne 2-Zimmer-Wohnung, 28 m², 4 Schlafplätze, 2. und oberste Etage, Terrasse 8 m². Wunderschöner Meerblick."
     }
 };
 

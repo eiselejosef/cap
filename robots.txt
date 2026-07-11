@@ -1,5 +1,18 @@
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /images-original/
+Disallow: /private/
 
 Sitemap: https://capesterel.info/sitemap.xml
 
+# Performance settings
+Crawl-delay: 1
+Request-rate: 30/60
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
