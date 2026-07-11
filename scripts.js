@@ -86,7 +86,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "How to Book",
-        bookingText: "The apartment can be booked through the <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> platform.<br><br>If you have any questions or would like further information, please feel free to contact us by email at <a href=\"mailto:capesterel83@yahoo.com\" title=\"Send email to Cap Esterel\">capesterel83@yahoo.com</a>",
+        bookingText: "The apartment can be booked through the <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> platform or on <a href=\"https://www.airbnb.com/rooms/1724007752222826577\" target=\"_blank\" title=\"Airbnb listing (English)\">Airbnb</a>.<br><br>If you have any questions or would like further information, please feel free to contact us by email at <a href=\"mailto:capesterel83@yahoo.com\" title=\"Send email to Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Location",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -185,7 +185,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Comment réserver",
-        bookingText: "La réservation s'effectue via la plateforme <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>.<br><br>Pour toute question ou si vous souhaitez obtenir de plus amples informations, n'hésitez pas à nous contacter par e-mail à <a href=\"mailto:capesterel83@yahoo.com\" title=\"Envoyer un email à Cap Esterel\">capesterel83@yahoo.com</a>",
+        bookingText: "La réservation s'effectue via la plateforme <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> ou sur <a href=\"https://www.airbnb.fr/rooms/1724007752222826577\" target=\"_blank\" title=\"Annonce Airbnb (Français)\">Airbnb</a>.<br><br>Pour toute question ou si vous souhaitez obtenir de plus amples informations, n'hésitez pas à nous contacter par e-mail à <a href=\"mailto:capesterel83@yahoo.com\" title=\"Envoyer un email à Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Localisation",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -285,7 +285,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Come prenotare",
-        bookingText: "La prenotazione viene effettuata tramite la piattaforma <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a>.<br><br>Per qualsiasi domanda o per ricevere ulteriori informazioni, non esitate a contattarci via e-mail all'indirizzo <a href=\"mailto:capesterel83@yahoo.com\" title=\"Invia un'email a Cap Esterel\">capesterel83@yahoo.com</a>",
+        bookingText: "La prenotazione viene effettuata tramite la piattaforma <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> o su <a href=\"https://www.airbnb.it/rooms/1724007752222826577\" target=\"_blank\" title=\"Inserzione Airbnb (Italiano)\">Airbnb</a>.<br><br>Per qualsiasi domanda o per ricevere ulteriori informazioni, non esitate a contattarci via e-mail all'indirizzo <a href=\"mailto:capesterel83@yahoo.com\" title=\"Invia un'email a Cap Esterel\">capesterel83@yahoo.com</a>",
         routeTitle: "Localizzazione",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
@@ -385,7 +385,7 @@ const translations = {
             </p>
         `,
         bookingTitle: "Wie man bucht",
-        bookingText: "Die Buchung wird über die Plattform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> vorgenommen.<br><br>Wenn Sie Fragen haben oder weitere Informationen wünschen, kontaktieren Sie uns gerne per E-Mail unter <a href=\"mailto:capesterel83@yahoo.com\" title=\"Email an Cap Esterel senden\">capesterel83@yahoo.com</a>",
+        bookingText: "Die Buchung wird über die Plattform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> oder auf <a href=\"https://www.airbnb.de/rooms/1724007752222826577\" target=\"_blank\" title=\"Airbnb Anzeige (Deutsch)\">Airbnb</a> vorgenommen.<br><br>Wenn Sie Fragen haben oder weitere Informationen wünschen, kontaktieren Sie uns gerne per E-Mail unter <a href=\"mailto:capesterel83@yahoo.com\" title=\"Email an Cap Esterel senden\">capesterel83@yahoo.com</a>",
         routeTitle: "Lage",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
