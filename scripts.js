@@ -27,8 +27,7 @@ const translations = {
         infoText: `
             Spend an unforgettable holiday on the French Riviera in this charming 2-room apartment (28 m²), accommodating up to 4 guests and featuring an 8 m² terrace. Enjoy its southeast exposure and the magnificent sea view!<br><br>
             <strong>Location :</strong><br>
-            - The apartment is located near Saint-Raphaël/Agay, within the CAP ESTEREL holiday village, and is only 300 m (approx. 5 minutes’ walk) from Plage du Pourrousset beach.<br>
-            - In the quiet “Le Belvédère” area, on the 2nd and top floor of building D4, you will enjoy a unique panoramic sea view — the perfect place to experience the beauty of the French Riviera.<br><br>
+            - The apartment is located near Saint-Raphaël/Agay, within the CAP ESTEREL holiday village, and is only 300 m (approx. 5 minutes’ walk) from Plage du Pourrousset beach.<br><br>
             <strong>Equipment :</strong><br>
             - a bedroom with a double bed (140 x 190 cm) + television, access to the terrace<br>
             - a living room with a sofa bed for 2 people (80 x 190 cm) + television, access to the terrace<br>
@@ -91,6 +90,7 @@ const translations = {
         routeTitle: "Location",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
+            In the quiet “Le Belvédère” area, on the 2nd and top floor of building D4, you will enjoy a unique panoramic sea view — the perfect place to experience the beauty of the French Riviera.<br><br>
             <ul>
                 <li><strong>By car:</strong> Highway A8, exit 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>By train:</strong> Agay stations (small station 800 m) or Saint-Raphaël Valescure (9 km). Connections by bus or taxi.</li>
@@ -126,8 +126,7 @@ const translations = {
         infoText: `
             Venez passer des vacances inoubliables sur la Côte d'Azur dans ce charmant appartement de 2 pièces de 28 m², pouvant accueillir jusqu'à 4 personnes, avec une terrasse de 8 m². Profitez de son exposition sud-est et de sa magnifique vue sur la mer !<br><br>
             <strong>Situation :</strong><br>
-            - L’appartement est situé à proximité de Saint-Raphaël/Agay, dans le village-vacances CAP ESTEREL, et se trouve à seulement 300 m (environ 5 minutes à pied) de la plage du Pourrousset.<br>
-            - Dans le quartier calme du Belvédère, au 2ᵉ et dernier étage du bâtiment D4, vous profiterez d’une vue panoramique exceptionnelle sur la mer — l’endroit idéal pour apprécier toute la beauté de la Côte d’Azur.<br><br>
+            - L’appartement est situé à proximité de Saint-Raphaël/Agay, dans le village-vacances CAP ESTEREL, et se trouve à seulement 300 m (environ 5 minutes à pied) de la plage du Pourrousset.<br><br>
             <strong>Aménagement :</strong><br>
             - une chambre avec lit double (140 x 190 cm) + télévision, accès terrasse<br>
             - un séjour avec canapé-lit 2 couchages (80 x 190 cm) + télévision, accès terrasse<br>
@@ -190,6 +189,7 @@ const translations = {
         routeTitle: "Localisation",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
+            Dans le quartier calme du Belvédère, au 2ᵉ et dernier étage du bâtiment D4, vous profiterez d’une vue panoramique exceptionnelle sur la mer — l’endroit idéal pour apprécier toute la beauté de la Côte d’Azur.<br><br>
             <ul>
                 <li><strong>En voiture :</strong> Autoroute A8, sortie 38 : Fréjus/Saint-Raphaël</li>
                 <li><strong>En train :</strong> Gares d’Agay (petite gare à 800 m) ou Saint-Raphaël Valescure (9 km). Liaisons par bus ou taxi.</li>
@@ -226,8 +226,7 @@ const translations = {
         infoText: `
             Venite a trascorrere una vacanza indimenticabile sulla Costa Azzurra in questo grazioso appartamento di 2 locali di 28 m², con 4 posti letto e una terrazza di 8 m². Godetevi l'esposizione a sud-est e la splendida vista sul mare!<br><br>
             <strong>Posizione :</strong><br>
-            - L’appartamento si trova nei pressi di Saint-Raphaël/Agay, nel villaggio turistico CAP ESTEREL, a soli 300 m (circa 5 minuti a piedi) dalla spiaggia di Plage du Pourrousset.<br>
-            - Nel tranquillo quartiere “Le Belvédère”, al 2° e ultimo piano dell’edificio D4, vi attende una splendida vista panoramica sul mare — il luogo perfetto per godere della bellezza della Costa Azzurra.<br><br>
+            - L’appartamento si trova nei pressi di Saint-Raphaël/Agay, nel villaggio turistico CAP ESTEREL, a soli 300 m (circa 5 minuti a piedi) dalla spiaggia di Plage du Pourrousset.<br><br>
             <strong>Aménagement :</strong><br>
             - una camera con letto matrimoniale (140 x 190 cm) + televisione, accesso alla terrazza<br>
             - un soggiorno con divano letto per 2 persone (80 x 190 cm) + televisione, accesso alla terrazza<br>
@@ -290,6 +289,7 @@ const translations = {
         routeTitle: "Localizzazione",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
+            Nel tranquillo quartiere “Le Belvédère”, al 2° e ultimo piano dell’edificio D4, vi attende una splendida vista panoramica sul mare — il luogo perfetto per godere della bellezza della Costa Azzurra.<br><br>
             <ul>
                 <li><strong>In auto:</strong> Autostrada A8, uscita 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>In treno:</strong> Stazioni di Agay (piccola stazione a 800 m) o Saint-Raphaël Valescure (9 km). Collegamenti con autobus o taxi.</li>
@@ -325,10 +325,9 @@ const translations = {
         infoTitle: "Über die Wohnung",
         infoText: `
             Verbringen Sie einen unvergesslichen Urlaub an der Côte d'Azur in dieser hübschen 2-Zimmer-Wohnung (28 m²) und 4 Schlafplätzen und einer 8 m² großen Terrasse. Freuen Sie sich auf die südöstliche Ausrichtung und einen herrlichen Meerblick!<br><br>
-            <strong>Lage :</strong><br>
-            - Die Wohnung befindet sich in der Nähe von Saint-Raphaël/Agay im Feriendorf CAP ESTEREL und liegt nur 300 m (ca. 5 Gehminuten) vom Strand Plage du Pourrousset entfernt.<br>
-            - Im ruhigen Quartier "Le Belvédère", im 2. und obersten Stock des Gebäudes D4, erwartet Sie ein einzigartiger Panoramablick über das Meer - der perfekte Ort, um die Schönheit der Côte d'Azur zu geniessen.<br><br>
-            <strong>Ausstattung :</strong><br>
+            <strong>Standort :</strong><br>
+            - Die Wohnung befindet sich in der Nähe von Saint-Raphaël/Agay im Feriendorf CAP ESTEREL und liegt nur 300 m (ca. 5 Gehminuten) vom Strand Plage du Pourrousset entfernt.<br><br>
+           <strong>Ausstattung :</strong><br>
             - ein Schlafzimmer mit Doppelbett (140 x 190 cm) + Fernseher, Zugang zur Terrasse<br>
             - ein Wohnzimmer mit Schlafsofa für 2 Personen (80 x 190 cm) + Fernseher, Zugang zur Terrasse<br>
             - ausgestattete Küche: Mikrowelle, Geschirrspüler, Kaffeemaschine<br>
@@ -387,9 +386,10 @@ const translations = {
         `,
         bookingTitle: "Wie man bucht",
         bookingText: "Die Buchung wird über die Plattform <a href=\"https://www.leboncoin.fr/ad/locations_saisonnieres/2326754619\" target=\"_blank\">leboncoin</a> vorgenommen.<br><br>Wenn Sie Fragen haben oder weitere Informationen wünschen, kontaktieren Sie uns gerne per E-Mail unter <a href=\"mailto:capesterel83@yahoo.com\" title=\"Email an Cap Esterel senden\">capesterel83@yahoo.com</a>",
-        routeTitle: "Anreise",
+        routeTitle: "Lage",
         routeText: `
             Résidence Village CAP ESTEREL, rue de la Rade, AGAY – 83700 Saint-Raphael, France<br><br>
+            Im ruhigen Quartier "Le Belvédère", im 2. und obersten Stock des Gebäudes D4, erwartet Sie ein einzigartiger Panoramablick über das Meer - der perfekte Ort, um die Schönheit der Côte d'Azur zu geniessen.<br><br>
             <ul>
                 <li><strong>Mit dem Auto:</strong> Autobahn A8, Ausfahrt 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>Mit dem Zug:</strong> Bahnhöfe Agay (kleiner Bahnhof 800 m) oder Saint-Raphaël Valescure (9 km). Verbindungen mit Bus oder Taxi.</li>
@@ -410,7 +410,7 @@ const translations = {
         navAbout: "Ferienwohnung",
         navServices: "l'Esterel",
         navBooking: "Buchung",
-        navRoute: "Anreise",
+        navRoute: "Lage",
         nextButton: "Weiter",
         prevButton: "Zurück",
         openGalleryButton: "Galerie öffnen",
