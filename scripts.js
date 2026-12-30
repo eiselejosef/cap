@@ -1,12 +1,12 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const userLanguage = navigator.language || navigator.userLanguage;
     const supportedLanguages = ['en', 'fr', 'de', 'it'];
-    const defaultLanguage = 'fr';
-
-    // Determine the initial language
-    const initialLanguage = supportedLanguages.find(lang => userLanguage.startsWith(lang)) || defaultLanguage;
-
+    const routeLanguage = window.location.pathname.split('/').filter(segment => supportedLanguages.includes(segment))[0];
+    const initialLanguage = translations[routeLanguage] ? routeLanguage : 'fr';
     setLanguage(initialLanguage);
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.setAttribute('href', `${window.location.pathname}${link.getAttribute('href')}`);
+    });
 
     // Call displayImages to show the initial set of images
     displayImages();
@@ -20,6 +20,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 const translations = {
     en: {
+        pageTitle: "Cap Esterel Sea View Holiday Apartment – Agay, France | 2-Room Mediterranean Vacation Rental",
+        pageDescription: "Luxury sea view holiday apartment in Cap Esterel, Agay, France. 2-bedroom, 4-bed Mediterranean rental with panoramic terrace. Perfect for families, couples. Free Wi-Fi, parking. Book your vacation now!",
         navbarBrand: "Holiday Apartment",
         title: "Welcome to Cap Esterel",
         galleryTitle: "Gallery",
@@ -119,6 +121,8 @@ const translations = {
         ogDescription: "Beautiful 2-room apartment, 28 m², 4 beds, 2nd and top floor, terrace 8 m². Stunning panoramic sea view."
     },
     fr: {
+        pageTitle: "Appartement de vacances avec vue mer au Cap Esterel – Agay, France",
+        pageDescription: "Appartement de vacances avec vue mer au Cap Esterel, à Agay. Terrasse panoramique, piscine et accès à la plage. Réservez votre séjour sur la Côte d'Azur.",
         navbarBrand: "Appartement de vacances",
         title: "Bienvenue à Cap Esterel",
         galleryTitle: "Galerie",
@@ -219,6 +223,8 @@ const translations = {
 
     },
     it: {
+        pageTitle: "Appartamento vacanze vista mare a Cap Esterel – Agay, Francia",
+        pageDescription: "Appartamento vacanze con vista mare a Cap Esterel, Agay. Terrazza panoramica, piscine e spiaggia nelle vicinanze. Prenota la tua vacanza in Costa Azzurra.",
         navbarBrand: "Appartamento per Vacanze",
         title: "Benvenuti a Cap Esterel",
         galleryTitle: "Galleria",
@@ -319,6 +325,8 @@ const translations = {
 
     },
     de: {
+        pageTitle: "Ferienwohnung mit Meerblick in Cap Esterel – Agay, Frankreich",
+        pageDescription: "Ferienwohnung mit Meerblick in Cap Esterel, Agay. Panoramaterrasse, Pools und Strand in der Nähe. Buchen Sie Ihren Urlaub an der Côte d'Azur.",
         navbarBrand: "Ferienwohnung",
         title: "Willkommen in Cap Esterel",
         galleryTitle: "Galerie",
@@ -420,6 +428,12 @@ const translations = {
 };
 
 function setLanguage(language) {
+    document.documentElement.lang = language;
+    document.title = translations[language].pageTitle;
+    document.querySelector('meta[name="description"]').setAttribute('content', translations[language].pageDescription);
+    const pageUrl = `https://capesterel.info/${language}/`;
+    document.querySelector('link[rel="canonical"]').setAttribute('href', pageUrl);
+    document.querySelector('meta[property="og:url"]').setAttribute('content', pageUrl);
     document.querySelector('.navbar-brand').innerText = translations[language].navbarBrand;
     document.getElementById('title').innerText = translations[language].title;
     document.getElementById('gallery-title').innerText = translations[language].galleryTitle;
