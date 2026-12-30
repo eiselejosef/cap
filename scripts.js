@@ -73,12 +73,12 @@ const translations = {
             <p>
                 Nearby attractions:
                 <ul>
-                    <li>Anthéor 8km</li>
+                    <li>Anthéor 4–5 km</li>
                     <li>Saint-Raphaël 9km</li>
                     <li>Fréjus 13km</li>
                     <li>Lac de Saint-Cassien 32km</li>
                     <li>Saint-Tropez 50km</li>
-                    <li>Nice 76 km</li>
+                    <li>Nice (city) 60–70 km</li>
                 </ul>
             </p>
             <p>
@@ -96,7 +96,7 @@ const translations = {
             <ul>
                 <li><strong>By car:</strong> Highway A8, exit 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>By train:</strong> Agay stations (small station 800 m) or Saint-Raphaël Valescure (9 km). Connections by bus or taxi.</li>
-                <li><strong>By plane:</strong> Nice Airport (71 km). Connections by train, bus or taxi.</li>
+                <li><strong>By plane:</strong> Nice Airport (about 60 km). Connections by train, bus or taxi.</li>
             </ul>
         `,
         impressumTitle: "Legal Notice",
@@ -174,12 +174,12 @@ const translations = {
             <p>
                 Attractions à proximité:
                 <ul>
-                    <li>Anthéor 8km
+                    <li>Anthéor 4–5 km
                     <li>Saint-Raphaël 9km
                     <li>Fréjus 13km
                     <li>Lac de Saint-Cassien 32km
                     <li>Saint-Tropez 50km
-                    <li>Nice 76 km
+                    <li>Nice (ville) 60–70 km
                 </ul>
             </p>
             <p>
@@ -197,7 +197,7 @@ const translations = {
             <ul>
                 <li><strong>En voiture :</strong> Autoroute A8, sortie 38 : Fréjus/Saint-Raphaël</li>
                 <li><strong>En train :</strong> Gares d’Agay (petite gare à 800 m) ou Saint-Raphaël Valescure (9 km). Liaisons par bus ou taxi.</li>
-                <li><strong>En avion :</strong> Aéroport de Nice (71 km). Liaisons par train, bus ou taxi.</li>
+                <li><strong>En avion :</strong> Aéroport de Nice (environ 60 km). Liaisons par train, bus ou taxi.</li>
             </ul>
         `,
         impressumTitle: "Impressum",
@@ -276,12 +276,12 @@ const translations = {
             <p>
                 Attrazioni nelle vicinanze:
                 <ul>
-                    <li>Anthéor 8km</li>
+                    <li>Anthéor 4–5 km</li>
                     <li>Saint-Raphaël 9km</li>
                     <li>Fréjus 13km</li>
                     <li>Lac de Saint-Cassien 32km</li>
                     <li>Saint-Tropez 50km</li>
-                    <li>Nizza 76 km</li>
+                    <li>Nizza (città) 60–70 km</li>
                 </ul>
             </p>
             <p>
@@ -299,7 +299,7 @@ const translations = {
             <ul>
                 <li><strong>In auto:</strong> Autostrada A8, uscita 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>In treno:</strong> Stazioni di Agay (piccola stazione a 800 m) o Saint-Raphaël Valescure (9 km). Collegamenti con autobus o taxi.</li>
-                <li><strong>In aereo:</strong> Aeroporto di Nizza (71 km). Collegamenti con treno, autobus o taxi.</li>
+                <li><strong>In aereo:</strong> Aeroporto di Nizza (circa 60 km). Collegamenti con treno, autobus o taxi.</li>
             </ul>
         `,
         impressumTitle: "Impressum",
@@ -378,12 +378,12 @@ const translations = {
             <p>
                 Sehenswürdigkeiten in der Nähe:
                 <ul>
-                    <li>Anthéor 8km</li>
+                    <li>Anthéor 4–5 km</li>
                     <li>Saint-Raphaël 9km</li>
                     <li>Fréjus 13km</li>
                     <li>Lac de Saint-Cassien 32km</li>
                     <li>Saint-Tropez 50km</li>
-                    <li>Nizza 76 km</li>
+                    <li>Nizza (Stadt) 60–70 km</li>
                 </ul>
             </p>
             <p>
@@ -401,7 +401,7 @@ const translations = {
             <ul>
                 <li><strong>Mit dem Auto:</strong> Autobahn A8, Ausfahrt 38: Fréjus/Saint-Raphaël</li>
                 <li><strong>Mit dem Zug:</strong> Bahnhöfe Agay (kleiner Bahnhof 800 m) oder Saint-Raphaël Valescure (9 km). Verbindungen mit Bus oder Taxi.</li>
-                <li><strong>Mit dem Flugzeug:</strong> Flughafen Nizza (71 km). Verbindungen mit Zug, Bus oder Taxi.</li>
+                <li><strong>Mit dem Flugzeug:</strong> Flughafen Nizza (ca. 60 km). Verbindungen mit Zug, Bus oder Taxi.</li>
             </ul>
         `,
         impressumTitle: "Impressum",
